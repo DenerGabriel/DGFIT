@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "DGFIT.Dominio/1.0.0": {
+        "runtime": {
+          "DGFIT.Dominio.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "DGFIT.Dominio/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

@@ -1,0 +1,11 @@
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\bin\Debug\net8.0\DGFIT.Dominio.deps.json
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\bin\Debug\net8.0\DGFIT.Dominio.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\bin\Debug\net8.0\DGFIT.Dominio.pdb
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\DGFIT.Dominio.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\DGFIT.Dominio.AssemblyInfoInputs.cache
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\DGFIT.Dominio.AssemblyInfo.cs
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\DGFIT.Dominio.csproj.CoreCompileInputs.cache
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\DGFIT.Dominio.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\refint\DGFIT.Dominio.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\DGFIT.Dominio.pdb
+C:\Users\dener\source\repos\DGFIT\DGFIT.Dominio\obj\Debug\net8.0\ref\DGFIT.Dominio.dll

@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "Kl1t21wFls8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFit.Tools\\DGFit.Tools.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\dener\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512"
+  ],
+  "logs": []
+}

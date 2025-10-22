@@ -1,0 +1,31 @@
+﻿<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8" />
+    <title>@ViewData["Title"] - DGFit</title>
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="wrapper">
+        <!-- Menu lateral -->
+        <nav id="sidebar" class="sidebar">
+            <div class="sidebar-header">
+                <h3>DGFit</h3>
+                <button id="btn-toggle">☰</button>
+            </div>
+            <ul class="list-unstyled components">
+                <li><a href="#">Alunos</a></li>
+                <li><a href="#">Financeiro</a></li>
+                <li><a href="#">Treinos</a></li>
+            </ul>
+        </nav>
+
+        <!-- Conteúdo principal -->
+        <div id="content" class="content">
+            @RenderBody()
+        </div>
+    </div>
+
+    <script src="~/js/site.js"></script>
+</body>
+</html>

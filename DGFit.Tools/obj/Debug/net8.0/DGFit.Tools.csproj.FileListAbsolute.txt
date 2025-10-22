@@ -1,0 +1,17 @@
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\bin\Debug\net8.0\DGFit.Tools.exe
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\bin\Debug\net8.0\DGFit.Tools.deps.json
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\bin\Debug\net8.0\DGFit.Tools.runtimeconfig.json
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\bin\Debug\net8.0\DGFit.Tools.dll
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\bin\Debug\net8.0\DGFit.Tools.pdb
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\bin\Debug\net8.0\BCrypt.Net-Next.dll
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.csproj.AssemblyReference.cache
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.AssemblyInfoInputs.cache
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.AssemblyInfo.cs
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.csproj.CoreCompileInputs.cache
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.To.252714FA.Up2Date
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.dll
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\refint\DGFit.Tools.dll
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.pdb
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\DGFit.Tools.genruntimeconfig.cache
+C:\Users\dener\source\repos\DGFIT\DGFit.Tools\obj\Debug\net8.0\ref\DGFit.Tools.dll

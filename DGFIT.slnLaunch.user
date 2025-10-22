@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "DGFIT.Api\\DGFIT.Api.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "DGFIT.Web\\DGFIT.Web.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

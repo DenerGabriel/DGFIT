@@ -1,0 +1,245 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\dener\\source\\repos\\DGFIT\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\dashboard\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\login\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\shared\\_loginlayout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{011EFAB1-C985-4AEA-A543-049C4B232624}|DGFIT.Api\\DGFIT.Api.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{011EFAB1-C985-4AEA-A543-049C4B232624}|DGFIT.Api\\DGFIT.Api.csproj|solutionrelative:dgfit.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{011EFAB1-C985-4AEA-A543-049C4B232624}|DGFIT.Api\\DGFIT.Api.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.api\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{011EFAB1-C985-4AEA-A543-049C4B232624}|DGFIT.Api\\DGFIT.Api.csproj|solutionrelative:dgfit.api\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|c:\\users\\dener\\source\\repos\\dgfit\\dgfit.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{CB0C1FF4-8BAE-4CF7-A6DC-2BBF1683A63E}|DGFIT.Web\\DGFIT.Web.csproj|solutionrelative:dgfit.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Login\\Login.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\Login\\Login.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Login\\Login.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\Login\\Login.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAmwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:52:18.961Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_LoginLayout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\Shared\\_LoginLayout.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Shared\\_LoginLayout.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\Shared\\_LoginLayout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:52:05.682Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:46:45.36Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:46:43.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:46:39.565Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Program.cs",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Program.cs",
+              "RelativeToolTip": "DGFIT.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:44:08.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Api\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DGFIT.Api\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Api\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DGFIT.Api\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T18:42:49.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Properties\\launchSettings.json",
+              "RelativeToolTip": "DGFIT.Web\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAA0AAAAAAAAAAAApwBgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-23T18:42:10.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "DGFIT.Web\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswCAAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:41:18.596Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UsuarioController.cs",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Api\\Controllers\\UsuarioController.cs",
+              "RelativeDocumentMoniker": "DGFIT.Api\\Controllers\\UsuarioController.cs",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Api\\Controllers\\UsuarioController.cs",
+              "RelativeToolTip": "DGFIT.Api\\Controllers\\UsuarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-23T18:40:23.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "DGFIT.Web\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "DGFIT.Web\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-23T18:39:06.944Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "DGFIT.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "DGFIT.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-23T18:38:58.178Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAmwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:37:48.752Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Dashboard\\Index.cshtml",
+              "RelativeDocumentMoniker": "DGFIT.Web\\Views\\Dashboard\\Index.cshtml",
+              "ToolTip": "C:\\Users\\dener\\source\\repos\\DGFIT\\DGFIT.Web\\Views\\Dashboard\\Index.cshtml",
+              "RelativeToolTip": "DGFIT.Web\\Views\\Dashboard\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-23T18:38:21.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

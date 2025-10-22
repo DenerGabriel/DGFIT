@@ -1,0 +1,15 @@
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\bin\Debug\net8.0\DGFIT.Infra.deps.json
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\bin\Debug\net8.0\DGFIT.Infra.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\bin\Debug\net8.0\DGFIT.Infra.pdb
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\bin\Debug\net8.0\DGFIT.Dominio.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\bin\Debug\net8.0\DGFIT.Dominio.pdb
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.csproj.AssemblyReference.cache
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.AssemblyInfoInputs.cache
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.AssemblyInfo.cs
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.csproj.CoreCompileInputs.cache
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.In.75A92295.Up2Date
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\refint\DGFIT.Infra.dll
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\DGFIT.Infra.pdb
+C:\Users\dener\source\repos\DGFIT\DGFIT.Infra\obj\Debug\net8.0\ref\DGFIT.Infra.dll
